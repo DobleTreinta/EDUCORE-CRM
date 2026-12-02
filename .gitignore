@@ -1,0 +1,47 @@
+
+# Dependencias
+node_modules/
+
+# Variables de entorno y credenciales
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+credentials/
+
+# Compilaciones
+dist/
+build/
+.vite/
+
+# Archivos temporales
+*.log
+logs/
+tmp/
+temp/
+
+# Archivos multimedia de WhatsApp
+uploads/
+media/
+audios/
+downloads/
+
+# Respaldos de PostgreSQL
+*.backup
+*.dump
+*.bak
+backups/
+
+# Configuración local
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Cloudflare
+.cloudflared/
+# Scripts locales de administración y pruebas
+backend/crearAdministracion.js
+backend/prueba-media.js
